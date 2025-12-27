@@ -1,0 +1,25 @@
+{
+    "email_config": {
+        "email": "re******",
+        "password": "XMY*********",
+        "imap_server": "im****",
+        "smtp_server": "sm*******",
+        "imap_port": 993,
+        "smtp_port": 465
+    },
+    "ai_config": {
+        "use_ai_reply": true,
+        "model": "gemma3:1b",
+        "api_url": "http://localhost:11434******te",
+        "system_prompt": "你***************依据收到的邮件内容，生成简洁、专业且针对性强的回复，并给用户提供帮助。",
+        "temperature": 0.7
+    },
+    "reply_config": {
+        "reply_subject_prefix": "Re: ",
+        "check_interval": 5,
+        "processed_emails_file": "processed_emails.txt",
+        "process_only_one": true,
+        "filtered_emails": ["apple.com", "xi**nk"],
+        "time_filter_seconds": 30
+    }
+}
